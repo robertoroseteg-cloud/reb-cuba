@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>La asfixia con válvula (1)</title>
+      <description>Rebelión · Cuba — https://rebelion.org/la-asfixia-con-valvula-1/</description>
+      <link>https://rebelion.org/la-asfixia-con-valvula-1/</link>
+      <guid isPermaLink="false">61f14addcb896bda</guid>
+      <pubDate>Thu, 03 Dec 2026 14:42:38 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/61f14addcb896bda.mp3" length="15274512" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>A los 97 años fallece Delio Gómez Ochoa, el comandante cubano que luchó por la liberación de República Dominicana</title>
       <description>Rebelión · Cuba — https://rebelion.org/a-los-97-anos-fallece-delio-gomez-ochoa-el-comandante-cubano-que-lucho-por-la-liberacion-de-republica-dominicana/</description>
       <link>https://rebelion.org/a-los-97-anos-fallece-delio-gomez-ochoa-el-comandante-cubano-que-lucho-por-la-liberacion-de-republica-dominicana/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">0996ddba04dc138e</guid>
       <pubDate>Thu, 13 Aug 2026 13:15:22 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/0996ddba04dc138e.mp3" length="3258000" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Fidel Castro la moral como escudo</title>
-      <description>Cuba – Rebelion — https://rebelion.org/fidel-castro-la-moral-como-escudo/</description>
-      <link>https://rebelion.org/fidel-castro-la-moral-como-escudo/</link>
-      <guid isPermaLink="false">2a84ea717adf1be2</guid>
-      <pubDate>Thu, 13 Aug 2026 13:14:52 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/2a84ea717adf1be2.mp3" length="7361136" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

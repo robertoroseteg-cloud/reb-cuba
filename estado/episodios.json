@@ -1,5 +1,14 @@
 [
   {
+    "id": "61f14addcb896bda",
+    "titulo": "La asfixia con válvula (1)",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/la-asfixia-con-valvula-1/",
+    "archivo": "61f14addcb896bda.mp3",
+    "bytes": 15274512,
+    "timestamp": 1796308958
+  },
+  {
     "id": "a9b58bd6e966d370",
     "titulo": "A los 97 años fallece Delio Gómez Ochoa, el comandante cubano que luchó por la liberación de República Dominicana",
     "fuente": "Rebelión · Cuba",
@@ -349,14 +358,5 @@
     "archivo": "0996ddba04dc138e.mp3",
     "bytes": 3258000,
     "timestamp": 1786626922
-  },
-  {
-    "id": "2a84ea717adf1be2",
-    "titulo": "Fidel Castro la moral como escudo",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/fidel-castro-la-moral-como-escudo/",
-    "archivo": "2a84ea717adf1be2.mp3",
-    "bytes": 7361136,
-    "timestamp": 1786626892
   }
 ]

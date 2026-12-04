@@ -1,5 +1,14 @@
 [
   {
+    "id": "f31adb2c33d4a558",
+    "titulo": "La asfixia con válvula (2)",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/la-asfixia-con-valvula-2/",
+    "archivo": "f31adb2c33d4a558.mp3",
+    "bytes": 11605104,
+    "timestamp": 1796416177
+  },
+  {
     "id": "61f14addcb896bda",
     "titulo": "La asfixia con válvula (1)",
     "fuente": "Rebelión · Cuba",
@@ -349,14 +358,5 @@
     "archivo": "87a97db0542ebd60.mp3",
     "bytes": 6072480,
     "timestamp": 1786712952
-  },
-  {
-    "id": "0996ddba04dc138e",
-    "titulo": "Fidel Castro, el hombre, el estratega, el revolucionario",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/fidel-castro-el-hombre-el-estratega-el-revolucionario/",
-    "archivo": "0996ddba04dc138e.mp3",
-    "bytes": 3258000,
-    "timestamp": 1786626922
   }
 ]

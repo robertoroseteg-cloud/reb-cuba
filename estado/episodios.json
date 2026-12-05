@@ -1,5 +1,14 @@
 [
   {
+    "id": "84c29320fff0d7b9",
+    "titulo": "Bloqueo y bombardeo mediático contra Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/bloqueo-y-bombardeo-mediatico-contra-cuba/",
+    "archivo": "84c29320fff0d7b9.mp3",
+    "bytes": 1473264,
+    "timestamp": 1796500776
+  },
+  {
     "id": "f31adb2c33d4a558",
     "titulo": "La asfixia con válvula (2)",
     "fuente": "Rebelión · Cuba",
@@ -349,14 +358,5 @@
     "archivo": "ddffb8dc58aab0c3.mp3",
     "bytes": 4662720,
     "timestamp": 1786970774
-  },
-  {
-    "id": "87a97db0542ebd60",
-    "titulo": "Fidel nos mira desde la historia",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/fidel-nos-mira-desde-la-historia/",
-    "archivo": "87a97db0542ebd60.mp3",
-    "bytes": 6072480,
-    "timestamp": 1786712952
   }
 ]

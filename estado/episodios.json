@@ -1,5 +1,14 @@
 [
   {
+    "id": "c2ad09c307081103",
+    "titulo": "La amenaza como método: Cuba y la ley del más fuerte",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/",
+    "archivo": "c2ad09c307081103.mp3",
+    "bytes": 3516048,
+    "timestamp": 1796966850
+  },
+  {
     "id": "8d34b8e21f7ae1c7",
     "titulo": "La última provocación pirata, un trumpista confeso viola el espacio aéreo cubano (I)",
     "fuente": "Rebelión · Cuba",
@@ -349,14 +358,5 @@
     "archivo": "e5e78c341e0ff0ed.mp3",
     "bytes": 3142800,
     "timestamp": 1787057347
-  },
-  {
-    "id": "011388eca9934f23",
-    "titulo": "Entre la parálisis y la resistencia: el turismo cubano en verano",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/entre-la-paralisis-y-la-resistencia-el-turismo-cubano-en-verano/",
-    "archivo": "011388eca9934f23.mp3",
-    "bytes": 2808432,
-    "timestamp": 1786970803
   }
 ]

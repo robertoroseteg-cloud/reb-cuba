@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>La amenaza como método: Cuba y la ley del más fuerte</title>
+      <description>Rebelión · Cuba — https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/</description>
+      <link>https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/</link>
+      <guid isPermaLink="false">c2ad09c307081103</guid>
+      <pubDate>Fri, 11 Dec 2026 05:27:30 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/c2ad09c307081103.mp3" length="3516048" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La última provocación pirata, un trumpista confeso viola el espacio aéreo cubano (I)</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-cubano-i/</description>
       <link>https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-cubano-i/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">e5e78c341e0ff0ed</guid>
       <pubDate>Tue, 18 Aug 2026 12:49:07 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/e5e78c341e0ff0ed.mp3" length="3142800" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Entre la parálisis y la resistencia: el turismo cubano en verano</title>
-      <description>Cuba – Rebelion — https://rebelion.org/entre-la-paralisis-y-la-resistencia-el-turismo-cubano-en-verano/</description>
-      <link>https://rebelion.org/entre-la-paralisis-y-la-resistencia-el-turismo-cubano-en-verano/</link>
-      <guid isPermaLink="false">011388eca9934f23</guid>
-      <pubDate>Mon, 17 Aug 2026 12:46:43 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/011388eca9934f23.mp3" length="2808432" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

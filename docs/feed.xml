@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Naza y el peligro para Cuba</title>
+      <description>Rebelión · Cuba — https://rebelion.org/pensamiento-critico-naza-y-el-peligro-para-cuba/</description>
+      <link>https://rebelion.org/pensamiento-critico-naza-y-el-peligro-para-cuba/</link>
+      <guid isPermaLink="false">49ace861a7ce7ca2</guid>
+      <pubDate>Tue, 15 Dec 2026 09:39:00 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/49ace861a7ce7ca2.mp3" length="2948400" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La amenaza como método: Cuba y la ley del más fuerte</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/</description>
       <link>https://rebelion.org/la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">26688f426d0b03a2</guid>
       <pubDate>Thu, 20 Aug 2026 12:53:22 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/26688f426d0b03a2.mp3" length="13079376" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Fidel: cien años que no cesan de nacer</title>
-      <description>Cuba – Rebelion — https://rebelion.org/fidel-cien-anos-que-no-cesan-de-nacer/</description>
-      <link>https://rebelion.org/fidel-cien-anos-que-no-cesan-de-nacer/</link>
-      <guid isPermaLink="false">e5e78c341e0ff0ed</guid>
-      <pubDate>Tue, 18 Aug 2026 12:49:07 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/e5e78c341e0ff0ed.mp3" length="3142800" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

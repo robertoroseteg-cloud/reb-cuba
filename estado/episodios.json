@@ -1,5 +1,14 @@
 [
   {
+    "id": "49ace861a7ce7ca2",
+    "titulo": "Naza y el peligro para Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/pensamiento-critico-naza-y-el-peligro-para-cuba/",
+    "archivo": "49ace861a7ce7ca2.mp3",
+    "bytes": 2948400,
+    "timestamp": 1797327540
+  },
+  {
     "id": "c2ad09c307081103",
     "titulo": "La amenaza como método: Cuba y la ley del más fuerte",
     "fuente": "Rebelión · Cuba",
@@ -349,14 +358,5 @@
     "archivo": "26688f426d0b03a2.mp3",
     "bytes": 13079376,
     "timestamp": 1787230402
-  },
-  {
-    "id": "e5e78c341e0ff0ed",
-    "titulo": "Fidel: cien años que no cesan de nacer",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/fidel-cien-anos-que-no-cesan-de-nacer/",
-    "archivo": "e5e78c341e0ff0ed.mp3",
-    "bytes": 3142800,
-    "timestamp": 1787057347
   }
 ]

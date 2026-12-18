@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Cuba bajo amenaza</title>
+      <description>Rebelión · Cuba — https://rebelion.org/cuba-bajo-amenaza/</description>
+      <link>https://rebelion.org/cuba-bajo-amenaza/</link>
+      <guid isPermaLink="false">15fcc0e57786f689</guid>
+      <pubDate>Fri, 18 Dec 2026 17:32:04 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/15fcc0e57786f689.mp3" length="3354480" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>La última provocación pirata, un trumpista confeso viola el espacio aéreo (II)</title>
+      <description>Rebelión · Cuba — https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-ii/</description>
+      <link>https://rebelion.org/la-ultima-provocacion-pirata-un-trumpista-confeso-viola-el-espacio-aereo-ii/</link>
+      <guid isPermaLink="false">0721dbc7a345436b</guid>
+      <pubDate>Fri, 18 Dec 2026 17:30:47 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/0721dbc7a345436b.mp3" length="7517376" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La «Operación Cubastroika»: el plan de Trump para quedarse con la economía cubana</title>
       <description>Rebelión · Cuba — https://rebelion.org/la-operacion-cubastroika-el-plan-de-trump-para-quedarse-con-la-economia-cubana/</description>
       <link>https://rebelion.org/la-operacion-cubastroika-el-plan-de-trump-para-quedarse-con-la-economia-cubana/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">1be936f870771216</guid>
       <pubDate>Sat, 22 Aug 2026 12:40:43 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/1be936f870771216.mp3" length="1967616" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>¿Por qué las nuevas medidas económicas violan la Constitución?</title>
-      <description>Cuba – Rebelion — https://rebelion.org/por-que-las-nuevas-medidas-economicas-violan-la-constitucion/</description>
-      <link>https://rebelion.org/por-que-las-nuevas-medidas-economicas-violan-la-constitucion/</link>
-      <guid isPermaLink="false">9e6906a85b62210e</guid>
-      <pubDate>Fri, 21 Aug 2026 12:50:30 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/9e6906a85b62210e.mp3" length="3351456" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«La historia me absolverá»</title>
-      <description>Cuba – Rebelion — https://rebelion.org/la-historia-me-absolvera-3/</description>
-      <link>https://rebelion.org/la-historia-me-absolvera-3/</link>
-      <guid isPermaLink="false">7d31262b259d8736</guid>
-      <pubDate>Thu, 20 Aug 2026 12:54:06 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/7d31262b259d8736.mp3" length="4667760" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

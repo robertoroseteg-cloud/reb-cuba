@@ -1,5 +1,14 @@
 [
   {
+    "id": "3eef55a335374114",
+    "titulo": "África y Cuba: relaciones históricas, políticas y humanas",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/",
+    "archivo": "3eef55a335374114.mp3",
+    "bytes": 2038896,
+    "timestamp": 1797698379
+  },
+  {
     "id": "15fcc0e57786f689",
     "titulo": "Cuba bajo amenaza",
     "fuente": "Rebelión · Cuba",
@@ -349,14 +358,5 @@
     "archivo": "3bb85cd39878c0a4.mp3",
     "bytes": 5731344,
     "timestamp": 1787402487
-  },
-  {
-    "id": "1be936f870771216",
-    "titulo": "La vigencia plena del legado de José Martí",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/la-vigencia-plena-del-legado-de-jose-marti/",
-    "archivo": "1be936f870771216.mp3",
-    "bytes": 1967616,
-    "timestamp": 1787402443
   }
 ]

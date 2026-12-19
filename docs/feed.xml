@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>África y Cuba: relaciones históricas, políticas y humanas</title>
+      <description>Rebelión · Cuba — https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/</description>
+      <link>https://rebelion.org/africa-y-cuba-relaciones-historicas-politicas-y-humanas/</link>
+      <guid isPermaLink="false">3eef55a335374114</guid>
+      <pubDate>Sat, 19 Dec 2026 16:39:39 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/3eef55a335374114.mp3" length="2038896" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Cuba bajo amenaza</title>
       <description>Rebelión · Cuba — https://rebelion.org/cuba-bajo-amenaza/</description>
       <link>https://rebelion.org/cuba-bajo-amenaza/</link>
@@ -318,14 +326,6 @@
       <guid isPermaLink="false">3bb85cd39878c0a4</guid>
       <pubDate>Sat, 22 Aug 2026 12:41:27 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/3bb85cd39878c0a4.mp3" length="5731344" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La vigencia plena del legado de José Martí</title>
-      <description>Cuba – Rebelion — https://rebelion.org/la-vigencia-plena-del-legado-de-jose-marti/</description>
-      <link>https://rebelion.org/la-vigencia-plena-del-legado-de-jose-marti/</link>
-      <guid isPermaLink="false">1be936f870771216</guid>
-      <pubDate>Sat, 22 Aug 2026 12:40:43 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/1be936f870771216.mp3" length="1967616" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

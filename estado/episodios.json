@@ -1,5 +1,23 @@
 [
   {
+    "id": "305d696401c33c71",
+    "titulo": "¿Invadirá militarmente Estados Unidos a Cuba?",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/",
+    "archivo": "305d696401c33c71.mp3",
+    "bytes": 5226912,
+    "timestamp": 1798223285
+  },
+  {
+    "id": "9cd8ac9933252462",
+    "titulo": "Estados Unidos no debe atacar Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/estados-unidos-no-debe-atacar-cuba/",
+    "archivo": "9cd8ac9933252462.mp3",
+    "bytes": 2602656,
+    "timestamp": 1798223206
+  },
+  {
     "id": "3eef55a335374114",
     "titulo": "África y Cuba: relaciones históricas, políticas y humanas",
     "fuente": "Rebelión · Cuba",
@@ -340,23 +358,5 @@
     "archivo": "16f0b6a3ae31e328.mp3",
     "bytes": 6606432,
     "timestamp": 1787576032
-  },
-  {
-    "id": "960a907e0813d245",
-    "titulo": "Estados Unidos, y el deterioro de las condiciones de vida en Cuba",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/estados-unidos-y-el-deterioro-de-las-condiciones-de-vida-en-cuba/",
-    "archivo": "960a907e0813d245.mp3",
-    "bytes": 14112864,
-    "timestamp": 1787402681
-  },
-  {
-    "id": "3bb85cd39878c0a4",
-    "titulo": "Estados Unidos apunta ahora al suministro de alimentos de Cuba",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/estados-unidos-apunta-ahora-al-suministro-de-alimentos-de-cuba/",
-    "archivo": "3bb85cd39878c0a4.mp3",
-    "bytes": 5731344,
-    "timestamp": 1787402487
   }
 ]

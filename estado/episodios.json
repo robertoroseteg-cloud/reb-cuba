@@ -1,5 +1,23 @@
 [
   {
+    "id": "8e3532e36b3e8814",
+    "titulo": "El asedio total contra Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/el-asedio-total-contra-cuba/",
+    "archivo": "8e3532e36b3e8814.mp3",
+    "bytes": 2932560,
+    "timestamp": 1798306275
+  },
+  {
+    "id": "46ffbf8c10573c16",
+    "titulo": "Autocríticas urgentes: La deuda de solidaridad que tenemos con Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/autocriticas-urgentes-la-deuda-de-solidaridad-que-tenemos-con-cuba/",
+    "archivo": "46ffbf8c10573c16.mp3",
+    "bytes": 4558176,
+    "timestamp": 1798306206
+  },
+  {
     "id": "305d696401c33c71",
     "titulo": "¿Invadirá militarmente Estados Unidos a Cuba?",
     "fuente": "Rebelión · Cuba",
@@ -340,23 +358,5 @@
     "archivo": "f6fab279be3cd4b4.mp3",
     "bytes": 4323888,
     "timestamp": 1787576203
-  },
-  {
-    "id": "cdac1070dbf5664c",
-    "titulo": "Cuba, el asedio y los cooperadores necesarios",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/cuba-el-asedio-y-los-cooperadores-necesarios/",
-    "archivo": "cdac1070dbf5664c.mp3",
-    "bytes": 9685152,
-    "timestamp": 1787576124
-  },
-  {
-    "id": "16f0b6a3ae31e328",
-    "titulo": "638 intentos de asesinar a un desalineado",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/638-intentos-de-asesinar-a-un-desalineado/",
-    "archivo": "16f0b6a3ae31e328.mp3",
-    "bytes": 6606432,
-    "timestamp": 1787576032
   }
 ]

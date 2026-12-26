@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>El asedio total contra Cuba</title>
+      <description>Rebelión · Cuba — https://rebelion.org/el-asedio-total-contra-cuba/</description>
+      <link>https://rebelion.org/el-asedio-total-contra-cuba/</link>
+      <guid isPermaLink="false">8e3532e36b3e8814</guid>
+      <pubDate>Sat, 26 Dec 2026 17:31:15 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/8e3532e36b3e8814.mp3" length="2932560" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Autocríticas urgentes: La deuda de solidaridad que tenemos con Cuba</title>
+      <description>Rebelión · Cuba — https://rebelion.org/autocriticas-urgentes-la-deuda-de-solidaridad-que-tenemos-con-cuba/</description>
+      <link>https://rebelion.org/autocriticas-urgentes-la-deuda-de-solidaridad-que-tenemos-con-cuba/</link>
+      <guid isPermaLink="false">46ffbf8c10573c16</guid>
+      <pubDate>Sat, 26 Dec 2026 17:30:06 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/46ffbf8c10573c16.mp3" length="4558176" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Invadirá militarmente Estados Unidos a Cuba?</title>
       <description>Rebelión · Cuba — https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/</description>
       <link>https://rebelion.org/invadira-militarmente-estados-unidos-a-cuba/</link>
@@ -310,22 +326,6 @@
       <guid isPermaLink="false">f6fab279be3cd4b4</guid>
       <pubDate>Mon, 24 Aug 2026 12:56:43 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/f6fab279be3cd4b4.mp3" length="4323888" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Cuba, el asedio y los cooperadores necesarios</title>
-      <description>Cuba – Rebelion — https://rebelion.org/cuba-el-asedio-y-los-cooperadores-necesarios/</description>
-      <link>https://rebelion.org/cuba-el-asedio-y-los-cooperadores-necesarios/</link>
-      <guid isPermaLink="false">cdac1070dbf5664c</guid>
-      <pubDate>Mon, 24 Aug 2026 12:55:24 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/cdac1070dbf5664c.mp3" length="9685152" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>638 intentos de asesinar a un desalineado</title>
-      <description>Cuba – Rebelion — https://rebelion.org/638-intentos-de-asesinar-a-un-desalineado/</description>
-      <link>https://rebelion.org/638-intentos-de-asesinar-a-un-desalineado/</link>
-      <guid isPermaLink="false">16f0b6a3ae31e328</guid>
-      <pubDate>Mon, 24 Aug 2026 12:53:52 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/16f0b6a3ae31e328.mp3" length="6606432" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

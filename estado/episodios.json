@@ -1,5 +1,50 @@
 [
   {
+    "id": "d2e09ea78b4ce63f",
+    "titulo": "La sorpresiva ruptura simultánea de las relaciones diplomáticas de Colombia con Cuba y con Nicaragua: algunas reflexiones",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/la-sorpresiva-ruptura-simultanea-de-las-relaciones-diplomaticas-de-colombia-con-cuba-y-con-nicaragua-algunas-reflexiones/",
+    "archivo": "d2e09ea78b4ce63f.mp3",
+    "bytes": 6649776,
+    "timestamp": 1798495773
+  },
+  {
+    "id": "3e0ee8fb693a86ed",
+    "titulo": "¿Cuba inviable y disfuncional?",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/cuba-inviable-y-disfuncional/",
+    "archivo": "3e0ee8fb693a86ed.mp3",
+    "bytes": 1310976,
+    "timestamp": 1798495598
+  },
+  {
+    "id": "c972366f81e1e8ce",
+    "titulo": "EE.UU. estrecha el cerco contra Cuba en una operación que tiene olor a cobalto y níquel",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/ee-uu-estrecha-el-cerco-contra-cuba-en-una-operacion-que-tiene-olor-a-cobalto-y-niquel/",
+    "archivo": "c972366f81e1e8ce.mp3",
+    "bytes": 2284704,
+    "timestamp": 1798495574
+  },
+  {
+    "id": "515860b861f8cd53",
+    "titulo": "Exrectores, premios nacionales y más de medio centenar de catedráticos, contra la agresión militar a Cuba",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/exrectores-premios-nacionales-y-mas-de-medio-centenar-de-catedraticos-contra-la-agresion-militar-a-cuba/",
+    "archivo": "515860b861f8cd53.mp3",
+    "bytes": 1256688,
+    "timestamp": 1798495520
+  },
+  {
+    "id": "a0bebdad91d3df23",
+    "titulo": "Ataque de EEUU a Cuba cruzó «la línea roja», denuncian desde China",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/ataque-de-eeuu-a-cuba-cruzo-la-linea-roja-denuncian-desde-china/",
+    "archivo": "a0bebdad91d3df23.mp3",
+    "bytes": 2375424,
+    "timestamp": 1798495496
+  },
+  {
     "id": "8e3532e36b3e8814",
     "titulo": "El asedio total contra Cuba",
     "fuente": "Rebelión · Cuba",
@@ -313,50 +358,5 @@
     "archivo": "2500d411c320d357.mp3",
     "bytes": 3621744,
     "timestamp": 1787953681
-  },
-  {
-    "id": "245efb5ef7d805a3",
-    "titulo": "Fidel, ciencia y soberanía",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/fidel-ciencia-y-soberania/",
-    "archivo": "245efb5ef7d805a3.mp3",
-    "bytes": 9516096,
-    "timestamp": 1787867754
-  },
-  {
-    "id": "cc4696d15f3a90e4",
-    "titulo": "Gaza 2.0",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/gaza-2-0/",
-    "archivo": "cc4696d15f3a90e4.mp3",
-    "bytes": 1221696,
-    "timestamp": 1787748837
-  },
-  {
-    "id": "e76fa79c5f4f2737",
-    "titulo": "Cuba, a pesar del imperialismo gringo",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/cuba-a-pesar-del-imperialismo-gringo/",
-    "archivo": "e76fa79c5f4f2737.mp3",
-    "bytes": 1719360,
-    "timestamp": 1787662241
-  },
-  {
-    "id": "e93646d2cabaee91",
-    "titulo": "Cuba al límite: por qué Estados Unidos ahoga a la isla más que nunca",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/cuba-al-limite-por-que-estados-unidos-ahoga-a-la-isla-mas-que-nunca/",
-    "archivo": "e93646d2cabaee91.mp3",
-    "bytes": 3227904,
-    "timestamp": 1787662205
-  },
-  {
-    "id": "f6fab279be3cd4b4",
-    "titulo": "Fidel Castro: el líder en su centenario",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/fidel-castro-el-lider-en-su-centenario/",
-    "archivo": "f6fab279be3cd4b4.mp3",
-    "bytes": 4323888,
-    "timestamp": 1787576203
   }
 ]

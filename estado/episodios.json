@@ -1,5 +1,50 @@
 [
   {
+    "id": "c80ee88882ed7959",
+    "titulo": "Por qué el ataque de Estados Unidos a Cuba es una escalada imprudente y peligrosa",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/por-que-el-ataque-de-estados-unidos-a-cuba-es-una-escalada-imprudente-y-peligrosa/",
+    "archivo": "c80ee88882ed7959.mp3",
+    "bytes": 2896272,
+    "timestamp": 1798573622
+  },
+  {
+    "id": "73f2503e3b23d84e",
+    "titulo": "Solidaridad con Cuba. ¡Fuera las garras imperialistas de la patria de Martí!",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/solidaridad-con-cuba-fuera-las-garras-imperialistas-de-la-patria-de-marti/",
+    "archivo": "73f2503e3b23d84e.mp3",
+    "bytes": 1329696,
+    "timestamp": 1798573550
+  },
+  {
+    "id": "3ea83ee50e377bef",
+    "titulo": "Ataque a Cuba: una agresión que el mundo habrá de responder",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/ataque-a-cuba-una-agresion-que-el-mundo-habra-de-responder/",
+    "archivo": "3ea83ee50e377bef.mp3",
+    "bytes": 906768,
+    "timestamp": 1798573516
+  },
+  {
+    "id": "0ebd81be724a3ef5",
+    "titulo": "Washington bombardea puerto de La Habana y desnuda su historial de crímenes",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/washington-bombardea-la-habana-y-desnuda-su-historial-de-crimenes/",
+    "archivo": "0ebd81be724a3ef5.mp3",
+    "bytes": 1908720,
+    "timestamp": 1798573482
+  },
+  {
+    "id": "3c6b0309b5308759",
+    "titulo": "Estados Unidos ataca a Cuba: por qué Trump quiere poner a la isla de rodillas",
+    "fuente": "Rebelión · Cuba",
+    "enlace": "https://rebelion.org/estados-unidos-ataca-a-cuba-por-que-trump-quiere-poner-a-la-isla-de-rodillas/",
+    "archivo": "3c6b0309b5308759.mp3",
+    "bytes": 4811040,
+    "timestamp": 1798573422
+  },
+  {
     "id": "d2e09ea78b4ce63f",
     "titulo": "La sorpresiva ruptura simultánea de las relaciones diplomáticas de Colombia con Cuba y con Nicaragua: algunas reflexiones",
     "fuente": "Rebelión · Cuba",
@@ -313,50 +358,5 @@
     "archivo": "df21155e9fb229d9.mp3",
     "bytes": 182304,
     "timestamp": 1792857175
-  },
-  {
-    "id": "f711e2592f6c1312",
-    "titulo": "Miserabilizar para someter: el recurso del método de EEUU hacia Cuba",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/miserabilizar-para-someter-el-recurso-del-metodo-de-eeuu-hacia-cuba/",
-    "archivo": "f711e2592f6c1312.mp3",
-    "bytes": 189792,
-    "timestamp": 1792856452
-  },
-  {
-    "id": "2fc30a88a41d6a29",
-    "titulo": "Contribución histórica y llamado de la época de Fidel Castro",
-    "fuente": "Rebelión · Cuba",
-    "enlace": "https://rebelion.org/contribucion-historica-y-llamado-de-la-epoca-de-fidel-castro/",
-    "archivo": "2fc30a88a41d6a29.mp3",
-    "bytes": 23235696,
-    "timestamp": 1792856209
-  },
-  {
-    "id": "9a5d3e8ce086946a",
-    "titulo": "Martí en la Revolución cubana",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/marti-en-la-revolucion-cubana/",
-    "archivo": "9a5d3e8ce086946a.mp3",
-    "bytes": 22564080,
-    "timestamp": 1788202687
-  },
-  {
-    "id": "18850978e2fe8099",
-    "titulo": "La crítica de la economía política y su horizonte revolucionario",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/la-critica-de-la-economia-politica-y-su-horizonte-revolucionario/",
-    "archivo": "18850978e2fe8099.mp3",
-    "bytes": 3647520,
-    "timestamp": 1788020455
-  },
-  {
-    "id": "2500d411c320d357",
-    "titulo": "La defensa de Cuba y el socialismo",
-    "fuente": "Cuba – Rebelion",
-    "enlace": "https://rebelion.org/la-defensa-de-cuba-y-el-socialismo/",
-    "archivo": "2500d411c320d357.mp3",
-    "bytes": 3621744,
-    "timestamp": 1787953681
   }
 ]

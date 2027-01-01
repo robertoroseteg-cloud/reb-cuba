@@ -8,6 +8,30 @@
     <itunes:author>Pipeline automatico</itunes:author>
 
     <item>
+      <title>Entre el bombardeo a Cuba y nosotros hay una cosa personal</title>
+      <description>Rebelión · Cuba — https://rebelion.org/905033-2/</description>
+      <link>https://rebelion.org/905033-2/</link>
+      <guid isPermaLink="false">818c69dd8b36af18</guid>
+      <pubDate>Fri, 01 Jan 2027 19:34:06 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/818c69dd8b36af18.mp3" length="3470976" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>«Es inadmisible el ataque militar de Estados Unidos contra Cuba»</title>
+      <description>Rebelión · Cuba — https://rebelion.org/es-inadmisible-el-ataque-militar-de-estados-unidos-contra-cuba/</description>
+      <link>https://rebelion.org/es-inadmisible-el-ataque-militar-de-estados-unidos-contra-cuba/</link>
+      <guid isPermaLink="false">c81a0cab5f2f1127</guid>
+      <pubDate>Fri, 01 Jan 2027 19:33:14 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/c81a0cab5f2f1127.mp3" length="3009600" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Cuba se niega a «arrodillarse ante el imperio»</title>
+      <description>Rebelión · Cuba — https://rebelion.org/cuba-se-niega-a-arrodillarse-ante-el-imperio/</description>
+      <link>https://rebelion.org/cuba-se-niega-a-arrodillarse-ante-el-imperio/</link>
+      <guid isPermaLink="false">49b2b50d00490989</guid>
+      <pubDate>Fri, 01 Jan 2027 19:32:42 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/49b2b50d00490989.mp3" length="1601712" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Apuntes desde la perspectiva jurídica internacional ante el ataque aéreo de EE.UU. contra Cuba</title>
       <description>Rebelión · Cuba — https://rebelion.org/apuntes-desde-la-perspectiva-juridica-internacional-ante-el-ataque-aereo-de-ee-uu-contra-cuba/</description>
       <link>https://rebelion.org/apuntes-desde-la-perspectiva-juridica-internacional-ante-el-ataque-aereo-de-ee-uu-contra-cuba/</link>
@@ -302,30 +326,6 @@
       <guid isPermaLink="false">2203774498942a30</guid>
       <pubDate>Fri, 06 Nov 2026 19:04:03 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/2203774498942a30.mp3" length="11701584" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Lo que esconde el cartel de la embajada estadounidense</title>
-      <description>Rebelión · Cuba — https://rebelion.org/lo-que-esconde-el-cartel-de-la-embajada-estadounidense/</description>
-      <link>https://rebelion.org/lo-que-esconde-el-cartel-de-la-embajada-estadounidense/</link>
-      <guid isPermaLink="false">be71bbe5d184076f</guid>
-      <pubDate>Mon, 02 Nov 2026 21:30:23 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/be71bbe5d184076f.mp3" length="1398672" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>De la última broma macabra de Trump a la inmediata tarea de Marcos Rubio</title>
-      <description>Rebelión · Cuba — https://rebelion.org/de-la-ultima-broma-macabra-de-trump-a-la-inmediata-tarea-de-marcos-rubio/</description>
-      <link>https://rebelion.org/de-la-ultima-broma-macabra-de-trump-a-la-inmediata-tarea-de-marcos-rubio/</link>
-      <guid isPermaLink="false">0fcd169a226c72a6</guid>
-      <pubDate>Mon, 02 Nov 2026 21:30:09 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/0fcd169a226c72a6.mp3" length="1637856" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La impronta de Fidel Castro en la gestión pública en la sociedad cubana</title>
-      <description>Rebelión · Cuba — https://rebelion.org/la-impronta-de-fidel-castro-en-la-gestion-publica-en-la-sociedad-cubana/</description>
-      <link>https://rebelion.org/la-impronta-de-fidel-castro-en-la-gestion-publica-en-la-sociedad-cubana/</link>
-      <guid isPermaLink="false">b04aff003a958f2c</guid>
-      <pubDate>Sat, 31 Oct 2026 17:01:13 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/reb-cuba/episodios/b04aff003a958f2c.mp3" length="5406480" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
